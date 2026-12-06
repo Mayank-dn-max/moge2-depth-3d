@@ -67,7 +67,7 @@ shape inside a frame is untouched, but the colour of the table stays the same co
 **3. Clean point clouds from single-view depth.** Back-projecting depth naively creates "flying pixels": streaks of
 points between a foreground edge and the background behind it. Points are dropped where the depth jumps by more than
 3 % per pixel, relative to the depth itself, and the valid-depth mask is eroded by one pixel. Relative rather than
-absolute thresholds make the same rule work on a desk (1 m) and a street (70 m).
+absolute thresholds make the same rule work on a desk (1m) and a street (70m).
 
 **4. Spending GPU seconds carefully.** ZeroGPU gives each visitor a small daily GPU quota, so only MoGe-2 inference
 runs inside the `@spaces.GPU` function, with a duration that scales with the clip (25 s + 0.25 s per frame, capped at
