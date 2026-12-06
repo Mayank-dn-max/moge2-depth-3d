@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.venv/
+# results and model files are never committed
+*.ply
+*.npy
+*.pt
+*.safetensors

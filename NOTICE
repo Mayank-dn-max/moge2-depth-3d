@@ -1,0 +1,13 @@
+MoGe-2 Depth & 3D Point Cloud
+Copyright 2026 Mayank (github.com/Mayank-dn-max)
+
+This project's code is licensed under the Apache License 2.0 (see LICENSE).
+
+It runs MoGe-2, https://github.com/microsoft/MoGe,
+Ruicheng Wang et al. (Microsoft), "MoGe-2: Accurate Monocular Geometry with Metric Scale and Sharp Details".
+MoGe code: MIT License. MoGe-2 weights (huggingface.co/Ruicheng/moge-2-vitl-normal): MIT License.
+
+No model weights are distributed here; they are downloaded from Hugging Face at run time.
+The example video and photo (space/examples/) and the media in docs/media/ are the author's own recordings.
+
+Gradio: Apache-2.0.
